@@ -1,3 +1,5 @@
+这是 Creating Extensions for iOS and OS X (WWDC 2014   Session 205) 的有关内容。
+
 最近打算给 app 加上通知中心预览的功能，因此来学习一下 Today Extensions。
 
 Extension Container 可以视为宿主 app，它可以承接多个 extensions。它们最终都是绑在一个 app 的 bundle 里面然后传给 App Store。
