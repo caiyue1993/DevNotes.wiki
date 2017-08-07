@@ -42,8 +42,8 @@ Open 只被用在 class 以及 class member 上，和 public 的区别在于：
 - 对于 getter 和 setter，我们可以给 setter 比 getter 更严格的访问权限。例如：
 
 ```Swift
-struct TrackingString {
-	private(set) var numberOfEdits = 0
+public struct TrackingString {
+	private(set) fileprivate var numberOfEdits = 0
 	var value: String = "" {
 		didSet {
 			numberOfEdits += 1
@@ -51,4 +51,4 @@ struct TrackingString {
 	}
 }
 ```
-分析一下，TrackingString 类和 value 都默认修饰符为 internal，而 numberOfEdits 被修饰成 private(set) 表示这个属性的 getter 仍然是默认的 internal，而 setter 是 private 的。
+分析一下，TrackingString 类是 public 的，value 是默认修饰符为 internal，而 numberOfEdits 被修饰成 private(set) 表示这个属性的 getter 是 fileprivate，而 setter 是 private 的。
